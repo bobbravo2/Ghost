@@ -24,9 +24,9 @@
   },
   "dependencies": {
     "@tryghost/email-addresses": "0.0.0",
-    "handlebars": "4.7.8",
+    "handlebars": "4.7.9",
     "juice": "9.1.0",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "moment": "2.29.1"
   }
 }
